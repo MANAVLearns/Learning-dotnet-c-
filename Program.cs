@@ -1,10 +1,42 @@
-﻿Console.WriteLine("Hello, World!");
+﻿// Console.WriteLine("Hello, World!");
 
-int attendence = 78;
 
-if(attendence >= 75){
-    Console.WriteLine("Eligible for exams");
-}
-else{
-    Console.WriteLine("Not Eligible");
+// Conditions
+
+
+// int attendence = 78;
+// if(attendence >= 75){
+//     Console.WriteLine("Eligible for exams");
+// }
+// else{
+//     Console.WriteLine("Not Eligible");
+// }
+
+// String
+
+// string status = (attendence>=75)?"Pass":"Detained";
+// Console.WriteLine("You are "+status);
+
+// var name = "Manav01";
+// Console.WriteLine($"Hello {name}");
+
+
+// loops
+// for
+
+
+// for(int i=1;i<=3;i++){
+//     Console.WriteLine($"Attempt {i}");
+// } 
+
+// while
+// var battery = 10;
+// while(battery>0){
+//     Console.WriteLine($"Your battery percentage is {battery}");
+//     battery --;
+// }
+
+string[] squads ={"Binary marvels","stark stack","Quantom compilers","Vibranium"};
+foreach(var squad in squads){
+    Console.WriteLine(squad);
 }
