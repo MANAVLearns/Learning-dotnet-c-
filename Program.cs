@@ -36,7 +36,15 @@
 //     battery --;
 // }
 
-string[] squads ={"Binary marvels","stark stack","Quantom compilers","Vibranium"};
-foreach(var squad in squads){
-    Console.WriteLine(squad);
-}
+// string[] squads ={"Binary marvels","stark stack","Quantom compilers","Vibranium"};
+// foreach(var squad in squads){
+//     Console.WriteLine(squad);
+// }
+
+Console.Write("Enter your name:");
+string? name= Console.ReadLine();
+
+Console.Write("Enter Birth year:");
+int.TryParse(Console.ReadLine(),out int birthYear);
+
+Console.WriteLine($"Hi(name),you are roughly{2026-birthYear} years old");
