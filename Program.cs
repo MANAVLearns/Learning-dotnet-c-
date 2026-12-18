@@ -49,19 +49,31 @@
 
 // Console.WriteLine($"Hi(name),you are roughly{2026-birthYear} years old");
 
-var attempt =3;
-start;
-Console.WriteLine("Enter your name: ");
+var attempt = 3;
+
+start:
+Console.Write("Enter your name: ");
 string? name = Console.ReadLine();
-if(string.IsNullOrEmpty(name)){
+
+if (string.IsNullOrWhiteSpace(name))
+{
     attempt--;
-    if(attempt == 0){
+
+    if (attempt == 0)
+    {
         goto attemptCompleted;
     }
-    else{
-        Console.WriteLine($"you have{attempt} attempt remain.");
+    else
+    {
+        Console.WriteLine($"You have {attempt} attempts remaining.");
+        goto start;
     }
 }
+
 Console.Write("Enter your birth year: ");
-int.TryParse(Console.ReadLine(),out int birthyear);
-Console.WriteLine($"Hi{name},you are roughly {2026-birthyear}years old.");
+int.TryParse(Console.ReadLine(), out int birthYear);
+
+Console.WriteLine($"Hi {name}, you are roughly {2026 - birthYear} years old.");
+
+attemptCompleted:
+Console.WriteLine("Program completed.");
