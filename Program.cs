@@ -2,11 +2,15 @@
 using System.Net;
 using System.Reflection.PortableExecutable;
 using static System.Net.Mime.MediaTypeNames;
-iflyable p1 = new warrior();
-iflyable p2 = new mage();
 
-p1.Attack();
-p2.Attack();
+
+//iflyable p1 = new warrior();
+//iflyable p2 = new mage();
+
+//p1.Attack();
+//p2.Attack();
+
+
 // Console.WriteLine("Hello, World!");
 
 
@@ -250,40 +254,105 @@ p2.Attack();
 
 
 
-public interface iflyable
+//public interface iflyable
+//{
+//    void Attack();
+//}
+//public class charachter : iflyable
+//{
+//    public string Name;
+//    public int Health;
+//    public int level;
+
+//    public virtual void Attack()
+//    {
+//        Console.WriteLine("Char attack.");
+//    }
+//}
+
+//public class warrior : charachter
+//{
+
+//    public override void Attack()
+//    {
+
+//        Console.WriteLine("Warrior attacks with sword");
+//    }
+//}
+
+//public class mage : charachter
+//{
+//    public override void Attack()
+//    {
+//        Console.WriteLine("Mage attacks with magic ");
+//    }
+//}
+
+
+
+//Array
+
+
+
+
+//int[] marks = new int[4];
+
+//marks[0] = 60;
+//marks[1] = 70;
+//marks[2] = 80;
+//marks[3] = 90;
+
+
+//int[] marks =   [60, 70, 80, 90 ];
+
+
+//for (int i = 0; i < marks.Length; i++)
+//{
+//    Console.WriteLine($"First Student marks  {i}: {marks[i]}");
+//}
+//Console.WriteLine($"Total Student : {marks.Length}");
+
+
+//int[] prices = { 450, 120, 890, 300 };
+
+
+////Array.Sort(prices);
+
+////Array.Reverse( prices );
+
+//foreach (int price in prices)
+//{
+//    Console.WriteLine($"the prices are : {price}");
+//}
+
+
+////highest among price 
+//Array.Sort(prices);
+//Array.Reverse(prices);
+//Console.WriteLine($"the highest price is : {prices[0]}");
+
+////MInimus among price
+
+//Console.WriteLine($"the lowes is : {prices[prices.Length]}");
+
+
+
+//List
+
+var cities = new List<string> { "Jaipur", "Delhi", "Mumbai" };
+Console.WriteLine($"Total cities : {cities.Count}");
+
+foreach ( var c in cities)
 {
-    void Attack();
+    Console.WriteLine($"{c}" );
 }
-public class charachter : iflyable
+
+cities.Add("Surat");
+cities.Remove("Delhi");
+
+Console.WriteLine("The cities after alteration are ");
+
+foreach (var c in cities)
 {
-    public string Name;
-    public int Health;
-    public int level;
-
-    public virtual void Attack()
-    {
-        Console.WriteLine("Char attack.");
-    }
+    Console.WriteLine($"{c}");
 }
-
-public class warrior : charachter
-{
-    public override void Attack()
-    {
-
-        Console.WriteLine("Warrior attacks with sword");
-    }
-}
-
-public class mage : charachter
-{
-    public override void Attack()
-    {
-        Console.WriteLine("Mage attacks with magic ");
-    }
-}
-
-
-
-    
-    
