@@ -339,20 +339,38 @@ using static System.Net.Mime.MediaTypeNames;
 
 //List
 
-var cities = new List<string> { "Jaipur", "Delhi", "Mumbai" };
-Console.WriteLine($"Total cities : {cities.Count}");
+//var cities = new List<string> { "Jaipur", "Delhi", "Mumbai" };
+//Console.WriteLine($"Total cities : {cities.Count}");
 
-foreach ( var c in cities)
+//foreach ( var c in cities)
+//{
+//    Console.WriteLine($"{c}" );
+//}
+
+//cities.Add("Surat");
+//cities.Remove("Delhi");
+
+//Console.WriteLine("The cities after alteration are ");
+
+//foreach (var c in cities)
+//{
+//    Console.WriteLine($"{c}");
+//}
+
+
+
+//Dictionary
+
+
+var StudentScores = new Dictionary<string, int>
 {
-    Console.WriteLine($"{c}" );
-}
+    {"MANAV",100 },
+    {"Lav",98 },
+    {"Nihal",50 }
+};
 
-cities.Add("Surat");
-cities.Remove("Delhi");
-
-Console.WriteLine("The cities after alteration are ");
-
-foreach (var c in cities)
+foreach (var S in StudentScores)
 {
-    Console.WriteLine($"{c}");
+    //Console.WriteLine($"{S}");
+    Console.WriteLine($"{S.Key}:{(S.Value)}%");
 }
