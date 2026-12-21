@@ -362,15 +362,24 @@ using static System.Net.Mime.MediaTypeNames;
 //Dictionary
 
 
-var StudentScores = new Dictionary<string, int>
-{
-    {"MANAV",100 },
-    {"Lav",98 },
-    {"Nihal",50 }
-};
+//var StudentScores = new Dictionary<string, int>
+//{
+//    {"MANAV",100 },
+//    {"Lav",98 },
+//    {"Nihal",50 }
+//};
 
-foreach (var S in StudentScores)
-{
-    //Console.WriteLine($"{S}");
-    Console.WriteLine($"{S.Key}:{(S.Value)}%");
-}
+//foreach (var S in StudentScores)
+//{
+//    //Console.WriteLine($"{S}");
+//    Console.WriteLine($"{S.Key}:{(S.Value)}%");
+//}
+
+int a = 15;
+int b = 5;
+int c = 10;
+
+int result = a + b * c;
+
+Console.WriteLine(result);
+
