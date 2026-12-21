@@ -1,4 +1,13 @@
-﻿// Console.WriteLine("Hello, World!");
+﻿using Microsoft.VisualBasic;
+using System.Net;
+using System.Reflection.PortableExecutable;
+using static System.Net.Mime.MediaTypeNames;
+iflyable p1 = new warrior();
+iflyable p2 = new mage();
+
+p1.Attack();
+p2.Attack();
+// Console.WriteLine("Hello, World!");
 
 
 // Conditions
@@ -49,31 +58,232 @@
 
 // Console.WriteLine($"Hi(name),you are roughly{2026-birthYear} years old");
 
-var attempt = 3;
 
-start:
-Console.Write("Enter your name: ");
-string? name = Console.ReadLine();
+//Year_cal 
 
-if (string.IsNullOrWhiteSpace(name))
+//var attempt = 3;
+
+//start:
+//Console.Write("Enter your name: ");
+//string? name = Console.ReadLine();
+
+//if (string.IsNullOrWhiteSpace(name))
+//{
+//    attempt--;
+
+//    if (attempt == 0)
+//    {
+//        goto attemptCompleted;
+//    }
+//    else
+//    {
+//        Console.WriteLine($"You have {attempt} attempts remaining.");
+//        goto start;
+//    }
+//}
+
+//Console.Write("Enter your birth year: ");
+//int.TryParse(Console.ReadLine(), out int birthYear);
+
+//Console.WriteLine($"Hi {name}, you are roughly {2026 - birthYear} years old.");
+
+//attemptCompleted:
+//Console.WriteLine("Program completed.");
+
+
+
+
+
+
+//string firstname, lastname;
+//int age;
+//string purpose;
+//int visitors;
+//int unit_no;
+//DateTime in_time, out_time;
+//bool status;
+
+//void entry()
+//{
+//    status = true;
+//    DateTime in_time = DateTime.Now;
+//    Console.WriteLine($"Entered at {in_time}");
+//}
+
+//void leaving()
+//{
+//    status = false;
+//    DateTime out_time = DateTime.Now;
+//    Console.WriteLine($"Exited at {out_time}");
+//}
+
+//void inputname()
+//{
+//    int attempt1 = 3, attempt2 = 3;
+//start:
+//    Console.WriteLine("Enter Your First Name: ");
+//    string? firstname = Console.ReadLine();
+
+//    if (string.IsNullOrEmpty(firstname))
+//    {
+//        attempt1--;
+//        if (attempt1 <= 0)
+//        {
+//            Console.WriteLine("You are out of attempts");
+//        }
+//        else
+//        {
+//            Console.WriteLine($"You have {attempt1} attempts");
+//            goto start;
+//        }
+//    }
+//    else
+//    {
+//        Console.WriteLine($"Visitor's First name is {firstname} ");
+//    }
+//    Console.WriteLine("Enter Your Last Name: ");
+//    string? lastname = Console.ReadLine();
+//    if (string.IsNullOrEmpty(lastname))
+//    {
+//        attempt2--;
+//        if (attempt2 <= 0)
+//        {
+//            Console.WriteLine("You are out of attempts");
+//        }
+//        else
+//        {
+//            Console.WriteLine($"You have {attempt2} attempts");
+//            goto start;
+//        }
+//    }
+//    else
+//    {
+//        Console.WriteLine($"Visitor's last name is {lastname} ");
+//    }
+//}
+
+//void cal_age()
+//{
+//    Console.Write("Enter your age: ");
+//    int current_age;
+//    int.TryParse(Console.ReadLine(), out current_age);
+//    if (current_age > 0)
+//    {
+//        age = current_age;
+//        Console.WriteLine($"Your age is: {age}");
+//    }
+//    else
+//    {
+//        Console.WriteLine("Please enter Positive age");
+//    }
+
+//}
+
+//void cal_visitor()
+//{
+
+//year:
+//    Console.Write("Enter your number of visitor: ");
+//    int visitors;
+//    int.TryParse(Console.ReadLine(), out visitors);
+//    if (visitors > 0)
+//    {
+//        Console.WriteLine($"total number of visitors are:{visitors}");
+//    }
+//    else
+//    {
+//        Console.WriteLine("Please enter Positive number");
+//    }
+//}
+//void cal_purpose()
+//{
+//    var attempt3 = 1;
+//start:
+//    Console.WriteLine("Enter Purpose of visit: ");
+//    string? name = Console.ReadLine();
+//    if (string.IsNullOrEmpty(name))
+//    {
+//        attempt3--;
+//        if (attempt3 == 0)
+//        {
+//            Console.WriteLine($"The purpose of visit can't be empty Please reattempt ");
+//            goto start;
+//        }
+//        else
+//        {
+//            Console.WriteLine($"you have {attempt3} attempt remain to write a valid purpose.");
+//        }
+//        goto start;
+//    }
+//    purpose = name;
+//}
+
+//void cal_unit_no()
+//{
+//start:
+//    Console.WriteLine("Enter owner's Unit number");
+//    int.TryParse(Console.ReadLine(), out int unit_no);
+//    while (unit_no <= 0)
+//    {
+//        Console.WriteLine("Invalid input");
+//        goto start;
+//    }
+//}
+
+//Console.WriteLine("Welcome to Binary Marvels Society!");
+//entry();
+//inputname();
+//cal_age();
+//cal_purpose();
+//cal_unit_no();
+//cal_visitor();
+//leaving();
+
+//iflyable p1 = new warrior();
+//iflyable p2 = new mage();
+
+//p1.Attack();
+//p2.Attack();
+
+//oops
+//inheritance
+
+
+
+public interface iflyable
 {
-    attempt--;
+    void Attack();
+}
+public class charachter : iflyable
+{
+    public string Name;
+    public int Health;
+    public int level;
 
-    if (attempt == 0)
+    public virtual void Attack()
     {
-        goto attemptCompleted;
-    }
-    else
-    {
-        Console.WriteLine($"You have {attempt} attempts remaining.");
-        goto start;
+        Console.WriteLine("Char attack.");
     }
 }
 
-Console.Write("Enter your birth year: ");
-int.TryParse(Console.ReadLine(), out int birthYear);
+public class warrior : charachter
+{
+    public override void Attack()
+    {
 
-Console.WriteLine($"Hi {name}, you are roughly {2026 - birthYear} years old.");
+        Console.WriteLine("Warrior attacks with sword");
+    }
+}
 
-attemptCompleted:
-Console.WriteLine("Program completed.");
+public class mage : charachter
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Mage attacks with magic ");
+    }
+}
+
+
+
+    
+    
